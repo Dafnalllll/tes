@@ -20,7 +20,7 @@
         </div>
         
         <p class="text-gray-600 text-lg leading-relaxed mb-6">
-            This is a simple Laravel application with beautiful Tailwind CSS styling.
+            This is a Me.
         </p>
         
         <div class="space-y-3">
